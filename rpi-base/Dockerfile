@@ -33,7 +33,7 @@ RUN apt-get update && apt-get install -y curl raspi-utils
 # ==========================================
 
 #0. Uses debug version of Distroless base image, which includes a busybox shell to run bash scripts.
-FROM gcr.io/distroless/base-debian13:debug@sha256:48858464b973bfab94db426b4e4626114a296c21e127404b6acc3367a3bc172e
+FROM gcr.io/distroless/base-debian13:debug@sha256:e8de98c7a8f6565f2a0d66544d4f336736b9279e301f5a9755c74907d951f060
 
 # 1. Bring over the binaries
 COPY --from=harvester /usr/bin/curl /usr/bin/curl
